@@ -6,4 +6,4 @@ This project attempts to remake the [iArtNorfolk] (http://iartnorfolk.com) websi
 * [Leaflet] (http://www.leafletjs.com)
 * [OpenStreetMap] (http://www.openstreetmap.org)
 
-You can currently access the Github Pages site [here] (https://c4hrva.github.io/norfolkart/dist/).
+You can currently access the Github Pages site [here] (https://c4hrva.github.io/norfolkart/).
