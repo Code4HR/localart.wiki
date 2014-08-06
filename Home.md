@@ -6,5 +6,6 @@ This project attempts to remake the [iArtNorfolk] (https://github.com/c4hrva/iAr
 * [Ember.js] (http://www.emberjs.com)
 * [Leaflet] (http://www.leafletjs.com)
 * [OpenStreetMap] (http://www.openstreetmap.org)
+* [PureCSS] (http://purecss.io/)
 
-You can currently access the Github Pages site [here] (https://c4hrva.github.io/norfolkart/) and the live site [here] (http://iartnorfolk.com).
+iArtNorfolk went [live] (http://iartnorfolk.com)!
